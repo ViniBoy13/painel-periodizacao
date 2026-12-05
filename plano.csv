@@ -1,0 +1,53 @@
+semana,macrociclo,fase,mesociclo,tipo,volume_km,longo_km,distribuicao,forca,intensidade_pct
+1,1,PPG I (Preparatório Geral),Meso 1 (Base I),Incorporação,12,4,90% Z1-Z2 / 10% Técnica,"Múltiplas Séries (MS) - Adaptação (2x/sem, 3x10-12)",55
+2,1,PPG I (Preparatório Geral),Meso 1 (Base I),Ordinário,15,5,85% Z2 / 15% Z3,Múltiplas Séries (MS) - Carga 65% 1RM,60
+3,1,PPG I (Preparatório Geral),Meso 1 (Base I),Choque Mod.,18,6,80% Z2 / 20% Z3,Múltiplas Séries (MS) - Carga 70% 1RM,65
+4,1,PPG I (Preparatório Geral),Meso 1 (Base I),Regenerativo,13,4,95% Z1-Z2 / 5% Z3,MS - Volume Reduzido (-30%),50
+5,1,PPG I (Preparatório Geral),Meso 2 (Base II),Ordinário,18,6.5,80% Z2 / 20% Z3,"MS - Força Geral (3x8-10, 75% 1RM)",60
+6,1,PPG I (Preparatório Geral),Meso 2 (Base II),Progressivo,22,8,80% Z2 / 20% Z3-Z4,MS - Fortalecimento Core e MEE,65
+7,1,PPG I (Preparatório Geral),Meso 2 (Base II),Choque,26,9.5,75% Z2 / 25% Z3-Z4,MS - Foco Quadríceps e Panturrilhas,70
+8,1,PPG I (Preparatório Geral),Meso 2 (Base II),Regenerativo,19,6,90% Z1-Z2 / 10% Z3,MS - Descanso / Carga leve,55
+9,1,PPE I (Preparatório Específico),Meso 3 (Limiar I),Ordinário,24,8.5,75% Z2 / 25% Z3-Z4,MS + Rest-Redistribution (Força Máxima),65
+10,1,PPE I (Preparatório Específico),Meso 3 (Limiar I),Progressivo,28,10,75% Z2 / 25% Z3-Z4,MS + Rest-Redistribution (78% 1RM),70
+11,1,PPE I (Preparatório Específico),Meso 3 (Limiar I),Choque,32,11.5,70% Z2 / 30% Z3-Z4,MS - Pliometria Baixa Intensidade,75
+12,1,PPE I (Preparatório Específico),Meso 3 (Limiar I),Regenerativo,23,7,90% Z1-Z2 / 10% Z3,MS - Manutenção Leve,58
+13,1,PPE I (Preparatório Específico),Meso 4 (Especif.),Ordinário,28,10,70% Z2 / 20% Z3 / 10% Z4,Cluster Sets - Potência e Stiffness,70
+14,1,PPE I (Preparatório Específico),Meso 4 (Especif.),Progressivo,33,12,70% Z2 / 20% Z3 / 10% Z4,Cluster Sets - Manutenção Velocidade,75
+15,1,PPE I (Preparatório Específico),Meso 4 (Especif.),Choque,38,13.5,65% Z2 / 20% Z3 / 15% Z4,Cluster Sets - Baixa Fadiga,80
+16,1,PPE I (Preparatório Específico),Meso 4 (Especif.),Regenerativo,27,8,85% Z1-Z2 / 15% Z3,Manutenção leve,62
+17,1,PPE I (Preparatório Específico),Meso 5 (Pré-Comp.),Progressivo,34,12,70% Z2 / 15% Z3 / 15% Z4-Z5,Cluster Sets / Pliometria,75
+18,1,PPE I (Preparatório Específico),Meso 5 (Pré-Comp.),Choque Espec.,39,14,65% Z2 / 15% Z3 / 20% Z4-Z5,Carga reduzida / Foco potência,80
+19,1,PC I (Competitivo I),Meso 5 (Pré-Comp.),Pico Volume M1,44,15,65% Z2 / 20% Z3 / 15% Z4,Cluster Sets - Manutenção,85
+20,1,PC I (Competitivo I),Meso 5 (Pré-Comp.),Regenerativo,32,10,85% Z1-Z2 / 15% Z3,Manutenção leve,65
+21,1,PC I (Competitivo I),Meso 6 (Polim. I),Polimento,40,12,70% Z2 / 20% Z3 / 10% Ritmo,Manutenção de Força (Vol. -50%),82
+22,1,PC I (Competitivo I),Meso 6 (Polim. I),Polimento,42,10,65% Z2 / 25% Ritmo / 10% Z5,Manutenção leve,88
+23,1,PC I (Competitivo I),Meso 6 (Polim. I),Pré-Competição,30,7,70% Z2 / 30% Ritmo 10k,Ativação neuromuscular curta,90
+24,1,PC I (Competitivo I),Meso 6 (Polim. I),COMPETIÇÃO I,20,10,PROVA CONTROLE 10 KM,Sem treino pesado na semana,95
+25,1,PT I (Transição I),Meso 7 (Transição),Transição,15,5,100% Z1-Z2 (Trote/Caminhada),Mobilidade e Estabilização,45
+26,1,PT I (Transição I),Meso 7 (Transição),Avaliação,12,4,100% Z1-Z2 + Testes,Reavaliação de Força (1RM),40
+27,2,PPG II (Reconstrução),Meso 8 (Reconstr.),Incorporação II,16,5,85% Z2 / 15% Z3,MS - Reconstrução Base,60
+28,2,PPG II (Reconstrução),Meso 8 (Reconstr.),Progressivo,20,7,80% Z2 / 20% Z3,MS - Força Geral (70% 1RM),65
+29,2,PPG II (Reconstrução),Meso 8 (Reconstr.),Choque,25,9,75% Z2 / 25% Z3-Z4,MS - Hipertrofia/Força (75% 1RM),70
+30,2,PPG II (Reconstrução),Meso 8 (Reconstr.),Regenerativo,18,6,90% Z1-Z2 / 10% Z3,MS - Volume Reduzido,55
+31,2,PPG II (Reconstrução),Meso 9 (Base Avan.),Progressivo,24,9,75% Z2 / 20% Z3 / 5% Z4,"MS - Força Máxima (80% 1RM, 4x6)",68
+32,2,PPG II (Reconstrução),Meso 9 (Base Avan.),Progressivo,30,11,70% Z2 / 20% Z3 / 10% Z4,MS - Força Máxima (80% 1RM),74
+33,2,PPG II (Reconstrução),Meso 9 (Base Avan.),Choque,36,13,70% Z2 / 20% Z3 / 10% Z4,MS - Força Máxima (82% 1RM),80
+34,2,PPG II (Reconstrução),Meso 9 (Base Avan.),Regenerativo,26,8,85% Z1-Z2 / 15% Z3,MS - Regenerativo,62
+35,2,PPE II (Especificidade),Meso 10 (Espec. II),Progressivo,32,11,70% Z2 / 20% Z3 / 10% HIIT,Rest-Redistribution - Potência,75
+36,2,PPE II (Especificidade),Meso 10 (Espec. II),Progressivo,38,13,65% Z2 / 20% Z3 / 15% HIIT,Rest-Redistribution - Potência,80
+37,2,PPE II (Especificidade),Meso 10 (Espec. II),Choque,44,15,65% Z2 / 20% Z3 / 15% HIIT,Pliometria + Rest-Redistribution,86
+38,2,PPE II (Especificidade),Meso 10 (Espec. II),Regenerativo,32,9,85% Z1-Z2 / 15% Z3,Manutenção leve,68
+39,2,PPE II (Especificidade),Meso 11 (Pico Esp.),Progressivo,38,13,65% Z2 / 15% Z3 / 20% HIIT/SIT,Cluster Sets - RIR 2-3,82
+40,2,PPE II (Especificidade),Meso 11 (Pico Esp.),Progressivo,45,15,60% Z2 / 20% Z3 / 20% HIIT/SIT,Cluster Sets - RIR 2-3,88
+41,2,PPE II (Especificidade),Meso 11 (Pico Esp.),Choque Máx.,50,17,60% Z2 / 20% Z3 / 20% HIIT/SIT,Cluster Sets - Rigidez tendínea,92
+42,2,PPE II (Especificidade),Meso 11 (Pico Esp.),Regenerativo,36,10,85% Z1-Z2 / 15% Z3,Manutenção leve,70
+43,2,PPE II (Especificidade),Meso 12 (Vol. Máx.),Progressivo,44,15,65% Z2 / 20% Z3 / 15% Ritmo,Cluster Sets - Potência mantida,85
+44,2,PPE II (Especificidade),Meso 12 (Vol. Máx.),Progressivo,50,17,65% Z2 / 20% Z3 / 15% Ritmo,Cluster Sets - Baixa fadiga,90
+45,2,PC II (Competitivo II),Meso 12 (Vol. Máx.),PICO ANUAL,55,18,60% Z2 / 25% Z3 / 15% Ritmo,Manutenção / Baixo Volume,94
+46,2,PC II (Competitivo II),Meso 12 (Vol. Máx.),Regenerativo,38,11,85% Z1-Z2 / 15% Z3,Manutenção leve,72
+47,2,PC II (Competitivo II),Meso 13 (Polim. II),Polimento,42,13,65% Z2 / 25% Z3 / 10% Ritmo,Treino de Força - Vol. -40%,90
+48,2,PC II (Competitivo II),Meso 13 (Polim. II),Polimento,32,10,60% Z2 / 30% Ritmo / 10% Z5,Ativação curta / Carga mínima,94
+49,2,PC II (Competitivo II),Meso 13 (Polim. II),Pré-Comp.,22,7,70% Z2 / 30% Ritmo 10k,Ativação neuromuscular leve,98
+50,2,PC II (Competitivo II),Meso 13 (Polim. II),PROVA ALVO,15,10,PROVA ALVO 10 KM (<50min),Sem treino de força pesado,100
+51,2,PT II (Transição II),Meso 14 (Transição),Transição Anual,14,5,100% Z1-Z2 (Regeneração),Mobilidade e Core,42
+52,2,PT II (Transição II),Meso 14 (Transição),Férias Ativas,10,4,Descanso ativo / Lazer,Descanso total do peso,35
